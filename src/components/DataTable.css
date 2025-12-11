@@ -1,0 +1,8 @@
+.table-container { background: #fff; padding: 14px; border-radius: 10px; box-shadow: 0 6px 18px rgba(15,23,42,0.06); margin-top: 20px; }
+.table-controls { margin-bottom: 12px; display:flex; justify-content:flex-end; }
+.table-controls .search { padding: 8px 10px; border-radius: 8px; border: 1px solid #e5e7eb; width: 260px; }
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th, .data-table td { padding: 12px 14px; border-bottom: 1px solid #eef2f7; text-align: left; }
+.data-table th { background: #fbfdff; color: #6b7280; cursor: pointer; font-weight: 700; }
+.data-table tr:hover { background: #fbfbfb; }
+
